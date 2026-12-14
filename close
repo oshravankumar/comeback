@@ -1,0 +1,60 @@
+[33mcommit f569eb0c389917ec83914a54b93fffb4e270b220[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmaster[m[33m, [m[1;31morigin/master[m[33m)[m
+Author: cmr <kumarsravan1227@gmail.com>
+Date:   Mon Dec 14 08:54:33 2026 +0530
+
+    again topull.txt ha..?
+
+[33mcommit 5d43bd757b9e29c8043c1a1141a296e601d3b5ec[m
+Author: cmr <kumarsravan1227@gmail.com>
+Date:   Sun Dec 13 12:43:24 2026 +0530
+
+    ooo
+
+[33mcommit 2b3d259bd87d7c243fcb2e18af92ddb567b7837e[m[33m ([m[1;31morigin/main[m[33m, [m[1;31morigin/HEAD[m[33m)[m
+Merge: e12fe59 5ce7166
+Author: oshravankumar <kumarsravan1227@gmail.com>
+Date:   Sun Dec 13 12:33:39 2026 +0530
+
+    Merge pull request #2 from oshravankumar/master
+    
+    Master
+
+[33mcommit 5ce7166eafd27a924bbc366ed2f5a95d17523c59[m
+Author: oshravankumar <kumarsravan1227@gmail.com>
+Date:   Sun Dec 13 12:33:04 2026 +0530
+
+    Create topull.txt
+
+[33mcommit e2c1256e3c1bddb5e3948902c2c564cc0891c1b1[m
+Author: cmr <kumarsravan1227@gmail.com>
+Date:   Sun Dec 13 12:21:45 2026 +0530
+
+    created more 2 mate
+
+[33mcommit e12fe59f84120998530f4896f522a835a35c2a1b[m
+Merge: 3a4e508 74cd8e1
+Author: oshravankumar <kumarsravan1227@gmail.com>
+Date:   Sun Dec 13 12:16:04 2026 +0530
+
+    Merge pull request #1 from oshravankumar/master
+    
+    Master
+
+[33mcommit 74cd8e156fcdff58d5db10a97f0e53249297cb38[m
+Merge: 44d2acb 3a4e508
+Author: cmr <kumarsravan1227@gmail.com>
+Date:   Sun Dec 13 12:10:37 2026 +0530
+
+    Merge remote-tracking branch 'origin/main'
+
+[33mcommit 3a4e5087a7e82fc5c807768c05576431f1c38c15[m
+Author: oshravankumar <kumarsravan1227@gmail.com>
+Date:   Sun Dec 13 11:17:21 2026 +0530
+
+    Initial commit
+
+[33mcommit 44d2acb01dc29c7e5406f479ce3e6e675e4ef079[m
+Author: cmr <kumarsravan1227@gmail.com>
+Date:   Sun Dec 13 11:12:43 2026 +0530
+
+    ex file pushed
